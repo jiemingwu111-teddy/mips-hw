@@ -1,0 +1,19 @@
+0.7
+2020.2
+May 21 2025
+22:59:56
+/home/teddy/VivadoProject/lab_3/lab_3.gen/sources_1/ip/data_ram/sim/data_ram.v,1754246230,verilog,,/home/teddy/VivadoProject/lab_3/lab_3.gen/sources_1/ip/inst_ram_2/sim/inst_ram.v,,data_ram,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/lab_3.gen/sources_1/ip/inst_ram_2/sim/inst_ram.v,1754467974,verilog,,/home/teddy/VivadoProject/lab_3/rtl/adder.v,,inst_ram,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/lab_3.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/adder.v,1754289957,verilog,,/home/teddy/VivadoProject/lab_3/rtl/alu.v,,adder,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/alu.v,1754410600,verilog,,/home/teddy/VivadoProject/lab_3/rtl/controller.v,,alu_assign,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/controller.v,1754478986,verilog,,/home/teddy/VivadoProject/lab_3/rtl/datapath.v,,alu_dec;controller;main_dec,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/datapath.v,1754477923,verilog,,/home/teddy/VivadoProject/lab_3/rtl/left_shift.v,,datapath,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/left_shift.v,1754244751,verilog,,/home/teddy/VivadoProject/lab_3/rtl/mips.v,,left_shift,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/mips.v,1754478986,verilog,,/home/teddy/VivadoProject/lab_3/rtl/mux2.v,,mips,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/mux2.v,1754309993,verilog,,/home/teddy/VivadoProject/lab_3/rtl/regfile.v,,mux2,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/regfile.v,1754418472,verilog,,/home/teddy/VivadoProject/lab_3/rtl/rstable_flip_flop.v,,regfile,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/rstable_flip_flop.v,1754338075,verilog,,/home/teddy/VivadoProject/lab_3/rtl/sign_extend.v,,rst_flop,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/sign_extend.v,1754244741,verilog,,/home/teddy/VivadoProject/lab_3/rtl/top.v,,sign_extend,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/rtl/top.v,1754411659,verilog,,/home/teddy/VivadoProject/lab_3/sim/testbench.v,,tops,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,
+/home/teddy/VivadoProject/lab_3/sim/testbench.v,1754409766,verilog,,,,testbench,,,../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef,,,,,

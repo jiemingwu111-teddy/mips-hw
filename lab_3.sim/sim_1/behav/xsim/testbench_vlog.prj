@@ -1,0 +1,22 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef" \
+"../../../../lab_3.gen/sources_1/ip/data_ram/sim/data_ram.v" \
+"../../../../lab_3.gen/sources_1/ip/inst_ram_2/sim/inst_ram.v" \
+"../../../../rtl/adder.v" \
+"../../../../rtl/alu.v" \
+"../../../../rtl/controller.v" \
+"../../../../rtl/datapath.v" \
+"../../../../rtl/left_shift.v" \
+"../../../../rtl/mips.v" \
+"../../../../rtl/mux2.v" \
+"../../../../rtl/regfile.v" \
+"../../../../rtl/rstable_flip_flop.v" \
+"../../../../rtl/sign_extend.v" \
+"../../../../rtl/top.v" \
+"../../../../sim/testbench.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

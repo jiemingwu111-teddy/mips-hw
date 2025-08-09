@@ -1,0 +1,32 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/lab_3.gen/sources_1/ip/data_ram/sim/data_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/lab_3.gen/sources_1/ip/inst_ram_2/sim/inst_ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module inst_ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/alu.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu_assign
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module controller
+INFO: [VRFC 10-311] analyzing module main_dec
+INFO: [VRFC 10-311] analyzing module alu_dec
+WARNING: [VRFC 10-3380] identifier 'alucontrol_reg' is used before its declaration [/home/teddy/VivadoProject/lab_3/rtl/controller.v:88]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/datapath.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module datapath
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/left_shift.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module left_shift
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/mips.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mips
+WARNING: [VRFC 10-3380] identifier 'alucontrol' is used before its declaration [/home/teddy/VivadoProject/lab_3/rtl/mips.v:11]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/mux2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux2
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/regfile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/rstable_flip_flop.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rst_flop
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/sign_extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sign_extend
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/rtl/top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tops
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/teddy/VivadoProject/lab_3/sim/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench

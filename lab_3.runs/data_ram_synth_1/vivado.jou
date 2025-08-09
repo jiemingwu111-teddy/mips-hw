@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Aug  4 02:37:13 2025
+# Process ID         : 81037
+# Current directory  : /home/teddy/VivadoProject/lab_3/lab_3.runs/data_ram_synth_1
+# Command line       : vivado -log data_ram.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source data_ram.tcl
+# Log file           : /home/teddy/VivadoProject/lab_3/lab_3.runs/data_ram_synth_1/data_ram.vds
+# Journal file       : /home/teddy/VivadoProject/lab_3/lab_3.runs/data_ram_synth_1/vivado.jou
+# Running On         : teddy-GF63
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz
+# CPU Frequency      : 4066.906 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 25031 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 33621 MB
+# Available Virtual  : 27869 MB
+#-----------------------------------------------------------
+source data_ram.tcl -notrace

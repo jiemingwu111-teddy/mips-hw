@@ -1,0 +1,7 @@
+Running: xsim.dir/tops_behav/xsimk -simmode gui -wdb tops_behav.wdb -simrunnum 0 -socket 52357
+Design successfully loaded
+Design Loading Memory Usage: 182636 KB (Peak: 182636 KB)
+Design Loading CPU Usage: 1630 ms
+Simulation completed
+Simulation Memory Usage: 277368 KB (Peak: 321904 KB)
+Simulation CPU Usage: 1640 ms

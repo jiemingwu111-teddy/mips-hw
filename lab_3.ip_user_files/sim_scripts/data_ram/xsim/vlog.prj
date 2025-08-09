@@ -1,0 +1,7 @@
+verilog xil_defaultlib -i "../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef" \
+"../../../../lab_3.gen/sources_1/ip/data_ram/sim/data_ram.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
